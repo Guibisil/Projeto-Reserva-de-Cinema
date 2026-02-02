@@ -1,0 +1,59 @@
+html, body {
+    height: 100%;
+    background-color: #243342
+}
+
+.senha {
+    background: url(../imagens/senha.png) no-repeat left;
+}
+
+.usuario {
+    background: url(../imagens/user.png) no-repeat left;
+}
+
+.usuario, .senha {
+    padding-left: 30px;
+    background-size: 20px;
+    background-position: left 5px center;
+    background-color: white;
+}
+
+.sala {
+    max-width: 600px;
+    min-width: 350px;
+}
+
+.col-sm-1 {
+    padding: 0px;
+}
+
+.col-sm-1 button {
+    width: 45px;
+    height: auto;
+    min-height: 10px;
+    min-height: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto;
+    padding: 0;
+    font-size: 0.8rem;
+    border-radius: 8px;
+}
+
+
+.sala .row .col-sm-1 {
+    flex: 1 1 0;
+    min-width: 0;
+    padding: 2px;
+    display: flex;
+    justify-content: center;
+}
+
+.sala button {
+    width: 100%;
+    max-width: 45px;
+    aspect-ratio: 1/1;
+    padding: 0;
+    font-size: clamp(0.5rem, 1.5vw, 0.8rem);
+}

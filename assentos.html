@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Assentos</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <link rel="stylesheet" href="css/style.css" />
+
+</head>
+
+<body class="d-flex flex-column min-vh-100" onload="carregar()">
+    
+<header class="d-flex container-fluid my-5 bg-warning text-white mt-0 justify-content-between">
+
+    <article class="py-3 text-center">
+        <a href="index.html" class="text-decoration-none"><p class="h3 text-white">Guib's Cinema</p></a>
+    </article>
+
+    <article class="p-3 text-center" id="logado">
+        <button class="btn btn-primary" onclick="window.location.href = 'login.html'; sessionStorage.removeItem('user')">Logout</button>
+    </article>
+
+</header>
+
+<main class="flex-grow-1">
+
+    <section class="text-center text-white py-3">
+        <article id="head">
+            <h3>--- | Sessão de ---</h3>
+            <h4>Horário: ---</h4>
+        </article>
+    </section>
+
+    <section class="container d-flex align-items-center mb-2">
+        <article class="text-white p-3"><h4>Ingresso:</h4></article>
+
+        <article class="d-flex gap-4">
+        
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="isso" id="full" checked>
+                <label class="form-check-label text-white" for="full">Inteiro</label>
+            </div>
+
+            <div class="form-check">
+                <input class="form-check-input" type="radio" name="isso" id="hf">
+                <label class="form-check-label text-white" for="hf">Meia-entrada</label>
+            </div>              
+        </article>
+
+    </section>
+
+    <section class="container d-flex align-items-center justify-content-center mb-3">
+        <article>
+            <button class="btn btn-outline-secondary" disabled>Livre</button>
+            <button class="btn btn-danger" disabled>Ocupado</button>
+            <button class="btn btn-primary" disabled>Inteiro</button>
+            <button class="btn btn-success" disabled>Meia</button>
+        </article>
+    </section>
+
+    <section class="container-fluid border border-secondary rounded-3 text-center text-white align-items-center justify-content-center py-3 mb-5 sala">
+        <h5 class="border mx-3" style="margin-bottom: 50px;">Tela</h5>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="a1" class="btn btn-outline-secondary" name="0">A1</button></div>
+            <div class="col-sm-1 mb-2"><button id="a2" class="btn btn-outline-secondary" name="0">A2</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="a3" class="btn btn-outline-secondary" name="0">A3</button></div>
+            <div class="col-sm-1 mb-2"><button id="a4" class="btn btn-outline-secondary" name="0">A4</button></div>
+            <div class="col-sm-1 mb-2"><button id="a5" class="btn btn-outline-secondary" name="0">A5</button></div>
+            <div class="col-sm-1 mb-2"><button id="a6" class="btn btn-outline-secondary" name="0">A6</button></div>
+            <div class="col-sm-1 mb-2"><button id="a7" class="btn btn-outline-secondary" name="0">A7</button></div>
+            <div class="col-sm-1 mb-2"><button id="a8" class="btn btn-outline-secondary" name="0">A8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+        </article>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="b1" class="btn btn-outline-secondary" name="0">B1</button></div>
+            <div class="col-sm-1 mb-2"><button id="b2" class="btn btn-outline-secondary" name="0">B2</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="b3" class="btn btn-outline-secondary" name="0">B3</button></div>
+            <div class="col-sm-1 mb-2"><button id="b4" class="btn btn-outline-secondary" name="0">B4</button></div>
+            <div class="col-sm-1 mb-2"><button id="b5" class="btn btn-outline-secondary" name="0">B5</button></div>
+            <div class="col-sm-1 mb-2"><button id="b6" class="btn btn-outline-secondary" name="0">B6</button></div>
+            <div class="col-sm-1 mb-2"><button id="b7" class="btn btn-outline-secondary" name="0">B7</button></div>
+            <div class="col-sm-1 mb-2"><button id="b8" class="btn btn-outline-secondary" name="0">B8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+        </article>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="c1" class="btn btn-outline-secondary" name="0">C1</button></div>
+            <div class="col-sm-1 mb-2"><button id="c2" class="btn btn-outline-secondary" name="0">C2</button></div>
+            <div class="col-sm-1 mb-2"></div> 
+            <div class="col-sm-1 mb-2"><button id="c3" class="btn btn-outline-secondary" name="0">C3</button></div>
+            <div class="col-sm-1 mb-2"><button id="c4" class="btn btn-outline-secondary" name="0">C4</button></div>
+            <div class="col-sm-1 mb-2"><button id="c5" class="btn btn-outline-secondary" name="0">C5</button></div>
+            <div class="col-sm-1 mb-2"><button id="c6" class="btn btn-outline-secondary" name="0">C6</button></div>
+            <div class="col-sm-1 mb-2"><button id="c7" class="btn btn-outline-secondary" name="0">C7</button></div>
+            <div class="col-sm-1 mb-2"><button id="c8" class="btn btn-outline-secondary" name="0">C8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+        </article>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="d1" class="btn btn-outline-secondary" name="0">D1</button></div>
+            <div class="col-sm-1 mb-2"><button id="d2" class="btn btn-outline-secondary" name="0">D2</button></div>
+            <div class="col-sm-1 mb-2"></div> 
+            <div class="col-sm-1 mb-2"><button id="d3" class="btn btn-outline-secondary" name="0">D3</button></div>
+            <div class="col-sm-1 mb-2"><button id="d4" class="btn btn-outline-secondary" name="0">D4</button></div>
+            <div class="col-sm-1 mb-2"><button id="d5" class="btn btn-outline-secondary" name="0">D5</button></div>
+            <div class="col-sm-1 mb-2"><button id="d6" class="btn btn-outline-secondary" name="0">D6</button></div>
+            <div class="col-sm-1 mb-2"><button id="d7" class="btn btn-outline-secondary" name="0">D7</button></div>
+            <div class="col-sm-1 mb-2"><button id="d8" class="btn btn-outline-secondary" name="0">D8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"></div>
+        </article>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="e1" class="btn btn-outline-secondary" name="0">E1</button></div>
+            <div class="col-sm-1 mb-2"><button id="e2" class="btn btn-outline-secondary" name="0">E2</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="e3" class="btn btn-outline-secondary" name="0">E3</button></div>
+            <div class="col-sm-1 mb-2"><button id="e4" class="btn btn-outline-secondary" name="0">E4</button></div>
+            <div class="col-sm-1 mb-2"><button id="e5" class="btn btn-outline-secondary" name="0">E5</button></div>
+            <div class="col-sm-1 mb-2"><button id="e6" class="btn btn-outline-secondary" name="0">E6</button></div>
+            <div class="col-sm-1 mb-2"><button id="e7" class="btn btn-outline-secondary" name="0">E7</button></div>
+            <div class="col-sm-1 mb-2"><button id="e8" class="btn btn-outline-secondary" name="0">E8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="e9" class="btn btn-outline-secondary" name="0">E9</button></div>
+            <div class="col-sm-1 mb-2"><button id="e10" class="btn btn-outline-secondary" name="0">E10</button></div>
+        </article>
+            
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="f1" class="btn btn-outline-secondary" name="0">F1</button></div>
+            <div class="col-sm-1 mb-2"><button id="f2" class="btn btn-outline-secondary" name="0">F2</button></div>
+            <div class="col-sm-1 mb-2"></div> 
+            <div class="col-sm-1 mb-2"><button id="f3" class="btn btn-outline-secondary" name="0">F3</button></div>
+            <div class="col-sm-1 mb-2"><button id="f4" class="btn btn-outline-secondary" name="0">F4</button></div>
+            <div class="col-sm-1 mb-2"><button id="f5" class="btn btn-outline-secondary" name="0">F5</button></div>
+            <div class="col-sm-1 mb-2"><button id="f6" class="btn btn-outline-secondary" name="0">F6</button></div>
+            <div class="col-sm-1 mb-2"><button id="f7" class="btn btn-outline-secondary" name="0">F7</button></div>
+            <div class="col-sm-1 mb-2"><button id="f8" class="btn btn-outline-secondary" name="0">F8</button></div>
+            <div class="col-sm-1 mb-2"></div> 
+            <div class="col-sm-1 mb-2"><button id="f9" class="btn btn-outline-secondary" name="0">F9</button></div>
+            <div class="col-sm-1 mb-2"><button id="f10" class="btn btn-outline-secondary" name="0">F10</button></div>
+        </article>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="g1" class="btn btn-outline-secondary" name="0">G1</button></div>
+            <div class="col-sm-1 mb-2"><button id="g2" class="btn btn-outline-secondary" name="0">G2</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="g3" class="btn btn-outline-secondary" name="0">G3</button></div>
+            <div class="col-sm-1 mb-2"><button id="g4" class="btn btn-outline-secondary" name="0">G4</button></div>
+            <div class="col-sm-1 mb-2"><button id="g5" class="btn btn-outline-secondary" name="0">G5</button></div>
+            <div class="col-sm-1 mb-2"><button id="g6" class="btn btn-outline-secondary" name="0">G6</button></div>
+            <div class="col-sm-1 mb-2"><button id="g7" class="btn btn-outline-secondary" name="0">G7</button></div>
+            <div class="col-sm-1 mb-2"><button id="g8" class="btn btn-outline-secondary" name="0">G8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="g9" class="btn btn-outline-secondary" name="0">G9</button></div>
+            <div class="col-sm-1 mb-2"><button id="g10" class="btn btn-outline-secondary" name="0">G10</button></div>
+        </article>
+
+        <article class="row px-3">
+            <div class="col-sm-1 mb-2"><button id="h1" class="btn btn-outline-secondary" name="0">H1</button></div>
+            <div class="col-sm-1 mb-2"><button id="h2" class="btn btn-outline-secondary" name="0">H2</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="h3" class="btn btn-outline-secondary" name="0">H3</button></div>
+            <div class="col-sm-1 mb-2"><button id="h4" class="btn btn-outline-secondary" name="0">H4</button></div>
+            <div class="col-sm-1 mb-2"><button id="h5" class="btn btn-outline-secondary" name="0">H5</button></div>
+            <div class="col-sm-1 mb-2"><button id="h6" class="btn btn-outline-secondary" name="0">H6</button></div>
+            <div class="col-sm-1 mb-2"><button id="h7" class="btn btn-outline-secondary" name="0">H7</button></div>
+            <div class="col-sm-1 mb-2"><button id="h8" class="btn btn-outline-secondary" name="0">H8</button></div>
+            <div class="col-sm-1 mb-2"></div>
+            <div class="col-sm-1 mb-2"><button id="h9" class="btn btn-outline-secondary" name="0">H9</button></div>
+            <div class="col-sm-1 mb-2"><button id="h10" class="btn btn-outline-secondary" name="0">H10</button></div>            
+        </article>
+                    
+    </section>
+
+    <hr style="color: white;">
+
+    <section class="container text-white py-3">
+        <article class="row gap-3 justify-content-between">
+            <div class="col-sm-4 border border-secondary rounded-3 py-3">
+                <h3 id="total">Preço Total: R$ 00,00</h3>
+                <button class="btn btn-outline-success" onclick="processo()">Pagar</button> 
+            </div>
+
+            <div class="col-sm-4 border border-secondary rounded-3 py-3">
+                <h5 id="ing_totais">Ingressos Totais: 0</h5>
+                <h5 id="ing_int">Inteiros: 0</h5>
+                <h5 id="ing_meia">Meia: 0</h5>
+            </div>
+        </article>
+        
+    </section>
+
+    <hr style="color: white;">
+
+</main>
+
+<footer class="container-fluid bg-warning d-flex justify-content-between align-items-center py-2">
+
+    <article class="lh-1">
+        <p class="h6 mb-1">Guib's @ 2026</p>
+        <p class="mb-0">guibs_cinema@gmail.com</p>
+        <p class="mg-0">+55 (054) 99110-2112</p>
+    </article>
+
+    <article>
+        <ul class="navbar-nav d-flex flex-row gap-3 pr-5" style="padding-right: 10px;"> 
+            <li class="nav-item">
+                <a href="https://www.instagram.com" class="link-opacity-75-hover">
+                    <img src="imagens/instagram.png" alt="Instagram" width="30">
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="https://www.facebook.com" class="link-opacity-75-hover">
+                    <img src="imagens/facebook.png" alt="Facebook" width="30">
+                </a>
+            </li>
+            <li class="nav-item">
+                <a href="https://www.x.com" class="link-opacity-75-hover">
+                    <img src="imagens/twitter.png" alt="X" width="30">
+                </a>
+            </li>
+        </ul>       
+    </article>
+
+</footer>
+
+<script src="js/assentos.js"></script>
+
+</body>
+
+</html>

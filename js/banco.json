@@ -1,0 +1,104 @@
+{
+    "hoje" : [{
+        "id" : 1,
+        "nome" : "A Empregada",
+        "imagem" : "a_empregada",
+        "genero" : ["Suspense"],
+        "sessao" : ["13:00", "16:30", "20:00"],
+        "dia" : 0,
+        "ocupado" : ["a1", "a3", "a4", "b2", "b6", "f3", "f4", "h10"]
+    },{
+        "id" : 2,
+        "nome" : "O Agente Secreto",
+        "imagem" : "o_agente_secreto",
+        "genero" : ["Drama", "Suspense", "Policial"],
+        "sessao" : ["14:30", "18:00"],
+        "dia" : 0,
+        "ocupado" : ["a5", "a6", "c2", "d4", "e1", "e9", "g5", "h1"]
+    },{
+        "id" : 3,
+        "nome" : "O Primata",
+        "imagem" : "o_primata",
+        "genero" : ["Terror"],
+        "sessao" : ["15:30", "17:30", "21:00"],
+        "dia" : 0,
+        "ocupado" : ["a2", "a7", "a8", "b1", "b3", "b4", "b5", "b8"]
+    },{
+        "id" : 4,
+        "nome" : "Socorro!",
+        "imagem" : "socorro",
+        "genero" : ["Thriller"],
+        "sessao" : ["13:30", "19:00"],
+        "dia" : 0,
+        "ocupado" : ["c1", "c3", "c5", "c8", "d2", "d6", "d7", "d8"]
+    },{
+        "id" : 5,
+        "nome" : "Justiça Artificial",
+        "imagem" : "justica_artificial",
+        "genero" : ["Thriller", "Ficção Científica"],
+        "sessao" : ["14:00", "16:30", "20:30"],
+        "dia" : 0,
+        "ocupado" : ["g1", "g2", "g3", "h4", "h5", "h7", "h8", "h9"]
+    },{
+        "id" : 6,
+        "nome" : "Avatar: Fogo e Cinzas",
+        "imagem" : "avatar_fogo_e_cinzas",
+        "genero" : ["Ação", "Aventura", "Drama"],
+        "sessao" : ["15:00", "19:30"],
+        "dia" : 0,
+        "ocupado" : ["a1", "b2", "c1", "d2", "e1", "f2", "g1", "h2"]
+    }
+    ],
+
+    
+    "amanha" : [{
+        "id" : 1,
+        "nome" : "Justiça Artificial",
+        "imagem" : "justica_artificial",
+        "genero" : ["Thriller", "Ficção Científica"],
+        "sessao" : ["13:30", "21:00"],
+        "dia" : 1,
+        "ocupado" : ["a8", "b8", "c8", "d8", "e10", "f10", "g10", "h10"]
+    },{
+        "id" : 2,
+        "nome" : "O Primata",
+        "imagem" : "o_primata",
+        "genero" : ["Terror"],
+        "sessao" : ["14:00", "18:00", "20:00"],
+        "dia" : 1,
+        "ocupado" : ["a2", "a4", "b1", "b3", "c6", "c8", "d5", "d7"]
+    },{
+        "id" : 3,
+        "nome" : "Avatar: Fogo e Cinzas",
+        "imagem" : "avatar_fogo_e_cinzas",
+        "genero" : ["Ação", "Aventura", "Drama"],
+        "sessao" : ["13:00", "17:30"],
+        "dia" : 1,
+        "ocupado" : ["e2", "e3", "e4", "e5", "e6", "e7", "e8", "e10"]
+    },{
+        "id" : 4,
+        "nome" : "A Empregada",
+        "imagem" : "a_empregada",
+        "genero" : ["Suspense"],
+        "sessao" : ["15:30", "19:30"],
+        "dia" : 1,
+        "ocupado" : ["a7", "b7", "c7", "d7", "e7", "f7", "g7", "h7"]
+    },{
+        "id" : 5,
+        "nome" : "Socorro!",
+        "imagem" : "socorro",
+        "genero" : ["Thriller"],
+        "sessao" : ["13:30", "19:00"],
+        "dia" : 1,
+        "ocupado" : ["a2", "a4", "a6", "b8", "f2", "f6", "g4", "h8"]
+    },{
+        "id" : 6,
+        "nome" : "O Agente Secreto",
+        "imagem" : "o_agente_secreto",
+        "genero" : ["Drama", "Suspense", "Policial"],
+        "sessao" : ["14:00", "18:00", "20:30"],
+        "dia" : 1,
+        "ocupado" : ["a3", "b5", "c1", "d8", "e4", "f9", "g2", "h10"]
+    }
+    ]
+}
